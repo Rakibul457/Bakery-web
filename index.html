@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Bakery-website</title>
+  </head>
+  <body>
+    <section class="">
+      <div
+        class="max-w-7xl mx-auto bg-[url('images/herobg.png')] bg-no-repeat flex flex-col items-start justify-between pb-28 bg-cover gap-20"
+      >
+        <!-- navbar -->
+        <div
+          class="flex items-center w-full px-3 py-2 gap-14 sm:gap-28 md:gap-56"
+        >
+          <div>
+            <img
+              src="images/navlogo (3).png"
+              alt=""
+              class="size-20 md:size-28"
+            />
+          </div>
+          <div
+            class="text-[#F5F5F5] text-base flex items-end justify-evenly gap-3 sm:gap-6 sm:text-xl font-semibold md:text-2xl"
+          >
+            <a href="" class="hover:text-[#E9BD8C]">Home</a>
+            <a href="" class="hover:text-[#E9BD8C]">Blog</a>
+            <a href="" class="hover:text-[#E9BD8C]">Contact Us </a>
+            <a href="" class="hover:text-[#E9BD8C]">Services</a>
+          </div>
+        </div>
+        <!-- heropart -->
+        <div class="">
+          <div class="flex flex-col gap-16 px-8 py-4 text-white">
+            <div>
+              <p
+                class="text-[#E9BD8C] sm:text-xl font-semibold text-base md:text-2xl"
+              >
+                Delicious Cafe
+              </p>
+              <h1
+                class="text-[#F5F5F5] text-5xl sm:text-6xl w-4/5 font-bold italic md:text-7xl"
+              >
+                Sweet Treats, Perfect Eats
+              </h1>
+            </div>
+
+            <div class="flex gap-3">
+              <button
+                class="hover:bg-[#933C24] border text-[#E9BD8C] hover:text-white border-[#E9BD8C] rounded-lg py-2 text-sm px-5 md:text-xl"
+              >
+                Shop Now
+              </button>
+              <button
+                class="hover:bg-[#933C24] border text-[#E9BD8C] hover:text-white border-[#E9BD8C] rounded-lg py-2 text-sm px-5 md:text-xl"
+              >
+                Learn More
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- nav + hero end -->
+    <section class="py-20 bg-[#f7f7f7]">
+      <div class="py-5 mb-8 text-center">
+        <h2 class="text-3xl font-extrabold md:text-4xl text-[#933C24]">
+          Top Products
+        </h2>
+      </div>
+
+      <div
+        class="grid max-w-6xl grid-cols-1 gap-6 px-10 mx-auto sm:px-5 sm:grid-cols-2 lg:grid-cols-3"
+      >
+        <!-- Product Card -->
+        <div
+          class="bg-[url('images/productsbg.png')] bg-cover bg-center rounded-2xl gap-5 flex flex-col justify-between shadow-lg overflow-hidden min-h-[320px]"
+        >
+          <div class="flex items-center justify-center pt-6">
+            <img src="images/product1 (2).png" alt="" class="w-44 h-44" />
+          </div>
+
+          <div class="flex flex-col gap-6 px-6 pb-6 text-white">
+            <div class="flex items-center justify-between">
+              <h4 class="text-2xl font-semibold">$40</h4>
+              <h4
+                class="px-4 py-1 text-base font-semibold border rounded-full cursor-pointer hover:bg-white hover:text-[#933C24] transition"
+              >
+                i
+              </h4>
+            </div>
+            <div class="flex items-center justify-between gap-3">
+              <h3 class="text-xl font-extrabold leading-tight">
+                Whole Grain Bread
+              </h3>
+              <button
+                class="bg-[#933C24] px-6 py-2 rounded-lg text-xl hover:bg-[#a64b2d] transition"
+              >
+                Add
+              </button>
+            </div>
+          </div>
+        </div>
+        <div
+          class="bg-[url('images/productsbg.png')] bg-cover bg-center rounded-2xl gap-5 flex flex-col justify-between shadow-lg overflow-hidden min-h-[320px]"
+        >
+          <div class="flex items-center justify-center pt-6">
+            <img src="images/product2.png" alt="" class="w-44 h-44" />
+          </div>
+
+          <div class="flex flex-col gap-6 px-6 pb-6 text-white">
+            <div class="flex items-center justify-between">
+              <h4 class="text-2xl font-semibold">$50</h4>
+              <h4
+                class="px-4 py-1 text-base font-semibold border rounded-full cursor-pointer hover:bg-white hover:text-[#933C24] transition"
+              >
+                i
+              </h4>
+            </div>
+            <div class="flex items-center justify-between gap-3">
+              <h3 class="text-xl font-extrabold leading-tight">
+                Whole Grain Bread
+              </h3>
+              <button
+                class="bg-[#933C24] px-6 py-2 rounded-lg text-xl hover:bg-[#a64b2d] transition"
+              >
+                Add
+              </button>
+            </div>
+          </div>
+        </div>
+        <div
+          class="bg-[url('images/productsbg.png')] bg-cover bg-center rounded-2xl gap-5 flex flex-col justify-between shadow-lg overflow-hidden min-h-[320px]"
+        >
+          <div class="flex items-center justify-center pt-6">
+            <img src="images/product3.png" alt="" class="w-44 h-44" />
+          </div>
+
+          <div class="flex flex-col gap-6 px-6 pb-6 text-white">
+            <div class="flex items-center justify-between">
+              <h4 class="text-2xl font-semibold">$60</h4>
+              <h4
+                class="px-4 py-1 text-base font-semibold border rounded-full cursor-pointer hover:bg-white hover:text-[#933C24] transition"
+              >
+                i
+              </h4>
+            </div>
+            <div class="flex items-center justify-between gap-3">
+              <h3 class="text-xl font-extrabold leading-tight">
+                Whole Grain Bread
+              </h3>
+              <button
+                class="bg-[#933C24] px-6 py-2 rounded-lg text-xl hover:bg-[#a64b2d] transition"
+              >
+                Add
+              </button>
+            </div>
+          </div>
+        </div>
+        <div
+          class="bg-[url('images/productsbg.png')] bg-cover bg-center rounded-2xl gap-5 flex flex-col justify-between shadow-lg overflow-hidden min-h-[320px]"
+        >
+          <div class="flex items-center justify-center pt-6">
+            <img src="images/product4.png" alt="" class="w-44 h-44" />
+          </div>
+
+          <div class="flex flex-col gap-6 px-6 pb-6 text-white">
+            <div class="flex items-center justify-between">
+              <h4 class="text-2xl font-semibold">$90</h4>
+              <h4
+                class="px-4 py-1 text-base font-semibold border rounded-full cursor-pointer hover:bg-white hover:text-[#933C24] transition"
+              >
+                i
+              </h4>
+            </div>
+            <div class="flex items-center justify-between gap-3">
+              <h3 class="text-xl font-extrabold leading-tight">
+                Whole Grain Bread
+              </h3>
+              <button
+                class="bg-[#933C24] px-6 py-2 rounded-lg text-xl hover:bg-[#a64b2d] transition"
+              >
+                Add
+              </button>
+            </div>
+          </div>
+        </div>
+        <div
+          class="bg-[url('images/productsbg.png')] bg-cover bg-center rounded-2xl gap-5 flex flex-col justify-between shadow-lg overflow-hidden min-h-[320px]"
+        >
+          <div class="flex items-center justify-center pt-6">
+            <img src="images/product5.png" alt="" class="w-44 h-44" />
+          </div>
+
+          <div class="flex flex-col gap-6 px-6 pb-6 text-white">
+            <div class="flex items-center justify-between">
+              <h4 class="text-2xl font-semibold">$80</h4>
+              <h4
+                class="px-4 py-1 text-base font-semibold border rounded-full cursor-pointer hover:bg-white hover:text-[#933C24] transition"
+              >
+                i
+              </h4>
+            </div>
+            <div class="flex items-center justify-between gap-3">
+              <h3 class="text-xl font-extrabold leading-tight">
+                Whole Grain Bread
+              </h3>
+              <button
+                class="bg-[#933C24] px-6 py-2 rounded-lg text-xl hover:bg-[#a64b2d] transition"
+              >
+                Add
+              </button>
+            </div>
+          </div>
+        </div>
+        <div
+          class="bg-[url('images/productsbg.png')] bg-cover bg-center rounded-2xl gap-5 flex flex-col justify-between shadow-lg overflow-hidden min-h-[320px]"
+        >
+          <div class="flex items-center justify-center pt-6">
+            <img src="images/product6.png" alt="" class="w-44 h-44" />
+          </div>
+
+          <div class="flex flex-col gap-6 px-6 pb-6 text-white">
+            <div class="flex items-center justify-between">
+              <h4 class="text-2xl font-semibold">$70</h4>
+              <h4
+                class="px-4 py-1 text-base font-semibold border rounded-full cursor-pointer hover:bg-white hover:text-[#933C24] transition"
+              >
+                i
+              </h4>
+            </div>
+            <div class="flex items-center justify-between gap-3">
+              <h3 class="text-xl font-extrabold leading-tight">
+                Whole Grain Bread
+              </h3>
+              <button
+                class="bg-[#933C24] px-6 py-2 rounded-lg text-xl hover:bg-[#a64b2d] transition"
+              >
+                Add
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- cards section end -->
+
+    <section class="pb-24 mx-auto pt-7 max-w-7xl">
+      <div
+        class="bg-[url('images/offerbg.png')] bg-cover bg-center bg-no-repeat w-full min-h-[400px] flex items-center justify-center"
+      >
+        <div
+          class="flex flex-col items-center justify-center max-w-md px-4 text-center text-white"
+        >
+          <h2 class="mb-3 text-3xl md:text-5xl text-[#933C24] font-bold">
+            20% Off Your First Order
+          </h2>
+          <p class="mb-5 text-sm md:text-xl text-[#5D5D5D] sm:text-base">
+            Suspendisse ac rhoncus nisl, eu tempor urna. Curabitur vel bibendum.
+          </p>
+          <button
+            class="bg-[#933C24] hover:bg-[#a84a2f] rounded-lg py-2 md:text-xl px-6 text-sm sm:text-base transition"
+          >
+            Learn More
+          </button>
+        </div>
+      </div>
+    </section>
+    <!-- offer end -->
+
+    <section>
+      <div class="px-8">
+        <div class="py-5 mb-8 text-center">
+          <h2 class="text-3xl md:text-4xl font-extrabold text-[#933C24]">
+            Explore More
+          </h2>
+        </div>
+
+        <div class="max-w-6xl mx-auto">
+          <div class="flex flex-col gap-12">
+            <div
+              class="flex items-center gap-4 border-b border-gray-300 justify-evenly md:justify-evenly"
+            >
+              <p
+                class="hover:underline hover:decoration-[#933C24] hover:underline-offset-4 hover:decoration-4 md:text-xl"
+              >
+                Cake
+              </p>
+              <p
+                class="hover:underline hover:decoration-[#933C24] hover:underline-offset-4 hover:decoration-4 md:text-xl"
+              >
+                Muffins
+              </p>
+              <p
+                class="hover:underline hover:decoration-[#933C24] hover:underline-offset-4 hover:decoration-4 md:text-xl"
+              >
+                Croissant
+              </p>
+              <p
+                class="hover:underline hover:decoration-[#933C24] hover:underline-offset-4 hover:decoration-4 md:text-xl"
+              >
+                Bread
+              </p>
+              <p
+                class="hover:underline hover:decoration-[#933C24] hover:underline-offset-4 hover:decoration-4 md:text-xl"
+              >
+                Tart
+              </p>
+              <p
+                class="hover:underline hover:decoration-[#933C24] hover:underline-offset-4 hover:decoration-4 md:text-xl"
+              >
+                Favorite
+              </p>
+            </div>
+
+            <div class="grid grid-cols-2 gap-6">
+              <div
+                class="bg-[url('images/explorebg.png')] bg-cover bg-center rounded-2xl gap-5 shadow-lg overflow-hidden min-h-[150px]"
+              ></div>
+              <div
+                class="bg-[url('images/explre2.png')] bg-cover bg-center rounded-2xl gap-5 shadow-lg overflow-hidden min-h-[200px]"
+              ></div>
+              <div
+                class="bg-[url('images/explre3.png')] bg-cover bg-center rounded-2xl gap-5 shadow-lg overflow-hidden min-h-[200px]"
+              ></div>
+              <div
+                class="bg-[url('images/explre4.png')] bg-cover bg-center rounded-2xl gap-5 shadow-lg overflow-hidden min-h-[200px]"
+              ></div>
+              <div
+                class="bg-[url('images/explre5.png')] bg-cover bg-center rounded-2xl gap-5 shadow-lg overflow-hidden min-h-[200px]"
+              ></div>
+              <div
+                class="bg-[url('images/explre6.png')] bg-cover bg-center rounded-2xl gap-5 shadow-lg overflow-hidden min-h-[200px]"
+              ></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- explore end -->
+
+    <section class="py-24 mx-auto max-w-7xl">
+      <div
+        class="bg-[url('images/aboutbg.png')] bg-cover bg-center bg-no-repeat w-full min-h-[400px] flex items-center justify-center"
+      >
+        <div
+          class="flex flex-col items-center justify-center max-w-md px-4 text-center text-white"
+        >
+          <h2 class="mb-3 text-4xl font-bold text-white">About us</h2>
+          <p class="mb-5 text-sm text-[#B9B9B9] sm:text-base">
+            Suspendisse ac rhoncus nisl, eu tempor urna. Curabitur vel bibendum
+            lorem. Morbi convallis.
+          </p>
+          <button
+            class="bg-[#933C24] hover:bg-[#a84a2f] rounded-lg py-2 px-6 text-sm sm:text-base transition"
+          >
+            Read More
+          </button>
+        </div>
+      </div>
+    </section>
+    <!-- about end -->
+
+    <section>
+      <div>
+        <div class="py-5 mb-8 text-center">
+          <h2 class="text-3xl md:text-4xl font-extrabold text-[#933C24]">
+            Featured Treats
+          </h2>
+        </div>
+
+        <div class="max-w-6xl mx-auto">
+          <div
+            class="grid grid-cols-1 gap-20 md:grid-cols-3 sm:grid-cols-2 px-7 justify-items-center"
+          >
+            <div
+              class="flex flex-col gap-3 hover:border hover:shadow-2xl hover:pb-2"
+            >
+              <img src="images/featured1.png" alt="" class="min-h-[100px]" />
+              <div class="flex items-center justify-between px-10">
+                <h3 class="text-xl font-bold md:text-2xl">Puff Pastry</h3>
+                <h3 class="text-xl font-bold md:text-2xl">$8</h3>
+              </div>
+            </div>
+            <div
+              class="flex flex-col gap-3 hover:border hover:shadow-2xl hover:pb-2"
+            >
+              <img src="images/featured2.png" alt="" class="min-h-[100px]" />
+              <div class="flex items-center justify-between px-10">
+                <h3 class="text-xl font-bold md:text-2xl">Doughnuts</h3>
+                <h3 class="text-xl font-bold md:text-2xl">$8</h3>
+              </div>
+            </div>
+            <div
+              class="flex flex-col gap-3 hover:border hover:shadow-2xl hover:pb-2"
+            >
+              <img src="images/featured3.png" alt="" class="min-h-[100px]" />
+              <div class="flex items-center justify-between px-10">
+                <h3 class="text-xl font-bold md:text-2xl">Brownies</h3>
+                <h3 class="text-xl font-bold md:text-2xl">$8</h3>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- featured end -->
+
+    <section>
+      <div class="pt-20 mx-auto max-w-7xl">
+        <div
+          class="bg-[url('images/fotterbg.png')] px-8 md:px-16 py-5 w-full bg-no-repeat"
+        >
+          <div
+            class="flex items-center justify-between border-b border-[#E9BD8C]"
+          >
+            <img
+              src="images/navlogo (3).png"
+              alt=""
+              class="size-16 md:size-28"
+            />
+            <div class="text-[#E9BD8C] flex items-center gap-5 pr-12">
+              <p class="md:text-2xl">Follow us</p>
+              <div class="text-2xl md:text-3xl">
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-square-instagram"></i>
+                <i class="fa-solid fa-square-phone"></i>
+                <i class="fa-brands fa-square-twitter"></i>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="flex flex-col items-start gap-16 py-8 r sm:flex-row sm:justify-between md:justify-around"
+          >
+            <div class="flex gap-32 md:gap-16 justify-evenly">
+              <div class="flex flex-col gap-3 text-white">
+                <h3 class="text-[#E9BD8C] font-bold text-2xl">About Us</h3>
+                <p class="text-sm md:text-xl">(456) 789-12301</p>
+                <p class="text-sm md:text-xl">info@modrino.co.uk</p>
+                <p class="text-sm md:text-xl">South 13th street</p>
+                <p class="text-sm md:text-xl">New york America</p>
+              </div>
+              <div class="flex flex-col gap-3 text-white">
+                <h3 class="text-[#E9BD8C] font-bold text-2xl">Explore</h3>
+                <p class="text-sm md:text-xl hover:text-[#E9BD8C]">Home</p>
+                <p class="text-sm md:text-xl hover:text-[#E9BD8C]">Blog</p>
+                <p class="text-sm md:text-xl hover:text-[#E9BD8C]">
+                  Contact us
+                </p>
+                <p class="text-sm md:text-xl hover:text-[#E9BD8C]">Services</p>
+              </div>
+            </div>
+            <div class="flex flex-col gap-5 text-white">
+              <h3 class="text-[#E9BD8C] font-bold text-2xl">Recent News</h3>
+              <div>
+                <div class="flex gap-3">
+                  <img src="images/fotterimg.png" alt="" class="size-14" />
+                  <div>
+                    <h5 class="text-[#E9BD8C]">June 14,2024</h5>
+                    <p>Puff pastry bliss.</p>
+                  </div>
+                </div>
+              </div>
+              <div>
+                <div class="flex gap-3">
+                  <img src="images/fotter2.png" alt="" class="size-14" />
+                  <div>
+                    <h5 class="text-[#E9BD8C]">June 14,2024</h5>
+                    <p>Puff pastry bliss.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex justify-center mt-12 text-gray-500">
+            <p>© 2024 Bake House. All rights reserved</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
